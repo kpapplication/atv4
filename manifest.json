@@ -1,0 +1,11 @@
+{
+  "name": "pub",
+  "displayName": "Kinopub",
+  "version": "0.0.25",
+  "entry": "pub.container.bundle",
+  "module": "./App",
+  "backgroundColor": "#150A0E",
+  "icon": "film",
+  "logo": "kinopub.png",
+  "wideImage": "background.jpg"
+}
