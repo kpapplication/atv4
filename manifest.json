@@ -7,5 +7,14 @@
   "backgroundColor": "#150A0E",
   "icon": "film",
   "logo": "kinopub.png",
-  "wideImage": "background.jpg"
+  "wideImage": "background.jpg",
+  "builds": [
+    {
+      "version": "0.0.27",
+      "minBuild": 19,
+      "chunks": [
+        "app"
+      ]
+    }
+  ]
 }
